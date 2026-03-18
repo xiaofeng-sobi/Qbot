@@ -1,0 +1,10 @@
+# AI Video Monitor - 依赖文件
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+APScheduler>=3.10.0
+python-dotenv>=1.0.0
+aiohttp>=3.9.0
+fake-useragent>=1.4.0
+markdown>=3.5.0
+jinja2>=3.1.0

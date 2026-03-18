@@ -1,0 +1,8 @@
+# 配置文件
+.env
+reports/
+*.pyc
+__pycache__/
+*.log
+venv/
+.venv/
